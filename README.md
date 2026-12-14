@@ -9,6 +9,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 | [0001-two-sum](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -16,6 +17,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
@@ -26,6 +28,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
@@ -44,4 +47,16 @@ My LeetCode solutions in Java, organized by DSA topics.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
