@@ -9,6 +9,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 | [0001-two-sum](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0485-max-consecutive-ones](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
