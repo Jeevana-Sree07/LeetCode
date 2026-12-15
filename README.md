@@ -37,6 +37,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
