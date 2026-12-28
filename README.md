@@ -9,6 +9,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 | [0001-two-sum](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
@@ -48,6 +49,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
