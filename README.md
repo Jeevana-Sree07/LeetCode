@@ -51,6 +51,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 | ------- |
 | [0136-single-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
+| [0868-binary-gap](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0868-binary-gap) |
 ## Divide and Conquer
 |  |
 | ------- |
