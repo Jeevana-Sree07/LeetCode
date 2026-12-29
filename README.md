@@ -7,6 +7,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0001-two-sum) |
+| [0078-subsets](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0136-single-number) |
@@ -49,6 +50,7 @@ My LeetCode solutions in Java, organized by DSA topics.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0268-missing-number) |
 | [0461-hamming-distance](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0461-hamming-distance) |
@@ -70,4 +72,8 @@ My LeetCode solutions in Java, organized by DSA topics.
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0344-reverse-string) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Jeevana-Sree07/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
